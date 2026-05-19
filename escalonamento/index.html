@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Visualizador de Combinatória</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+<div class="container">
+      
+  <div class="top">
+
+    <div class="title">
+      Combinatória: Escalonamento de Seleções
+    </div>
+
+    <div class="info">
+      <small>Total de Seleções</small>
+      <h2 id="resultado">720</h2>
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <div class="selection-wrapper" id="selectionWrapper"></div>
+
+    <div class="formula">
+      <h1 id="formulaText">10 × 9 × 8 = 720</h1>
+
+      <p>
+        Cada seleção adicionada multiplica o total de possibilidades.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="bottom">
+
+    <button class="btn btn-add" onclick="addSelection()">
+      + Adicionar Seleção
+    </button>
+
+    <button class="btn btn-reset" onclick="resetSelections()">
+      Reiniciar
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
